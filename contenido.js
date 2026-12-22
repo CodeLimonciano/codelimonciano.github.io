@@ -40,8 +40,8 @@ window.WEB = {
     { color:"#ff5a2b", t:["Butterfly","Mariposa"], mochila:"mochila_mariposa.glb", mTris:3998, peluche:"mariposa.glb", pTris:3246 },
     { color:"#1f4a3e", t:["Forest","Bosque"],      mochila:"mochila_bosque.glb",   mTris:3998, peluche:"bosque.glb",   pTris:3954 },
     { color:"#4b1f9e", t:["Plum","Ciruela"],       mochila:"mochila_ciruela.glb",  mTris:4205, peluche:"ciruela.glb",  pTris:3889 },
-    { color:"#ffffff", t:["Snow","Nieve"],         mochila:"mochila_nieve.glb",    mTris:3999, peluche:"nieve.glb",    pTris:3720 },
-    { color:"#2f6fd6", t:["Shades","Lentes"],      peluche:"lentes.glb", pTris:3720 },
+    { color:"#ffffff", t:["Snow","Nieve"],         mochila:"mochila_nieve.glb",    mTris:3999, peluche:"nieve.glb",    pTris:3812 },
+    { color:"#2f6fd6", t:["Shades","Lentes"],      peluche:"lentes.glb", pTris:3946 },
     { color:"#e8867f", t:["Coral","Coral"],        peluche:"coral.glb",  pTris:3738 }
   ],
 
